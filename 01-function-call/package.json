@@ -1,0 +1,30 @@
+{
+  "name": "function-call-agent",
+  "version": "1.0.0",
+  "description": "基于提示词的工具智能体项目，支持函数调用（Function Calling），使用 DeepSeek API",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "example": "node examples/basic-usage.js"
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "function-calling",
+    "llm",
+    "deepseek",
+    "openai-compatible"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "openai": "^4.20.0",
+    "dotenv": "^16.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0"
+  }
+}
+
